@@ -1,4 +1,6 @@
 # AutoDev
+<img width="475" height="543" alt="image" src="https://github.com/user-attachments/assets/1af48acd-50e2-465a-91c7-5bf6ee3fa38b" />
+
 
 Application that manages multiple local Git repositories in parallel & executes day-wise / time-wise scheduled commits
 
