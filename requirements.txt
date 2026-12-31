@@ -1,0 +1,5 @@
+# Optional packages for Windows system tray icon & standalone .exe packaging.
+# The core scheduler, GUI, Git engine, and offline queue use Python's stdlib only.
+pystray>=0.19.5
+pillow>=10.0.0
+pyinstaller>=6.0.0
