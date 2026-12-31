@@ -1,6 +1,6 @@
-# AutoDev Local (Windows Native App)
+# AutoDev
 
-A minimal, offline-aware Windows desktop application that manages **multiple local Git repositories in parallel**, executes **day-wise / time-wise scheduled commits across three task modes**, supports **commit sign-off (`-s`) and GPG/SSH signing (`-S`)**, minimizes to the **Windows system tray**, and includes a **Dark / Light SaaS UI**, interactive **Diff Viewer**, and **one-click Revert** inside Queue & History.
+Application that manages multiple local Git repositories in parallel & executes day-wise / time-wise scheduled commits
 
 ## Quick Start
 
@@ -30,12 +30,6 @@ A minimal, offline-aware Windows desktop application that manages **multiple loc
 - **Setup:** Enter prompt instructions + target repo files and click **Generate Preview**. Review the exact modified files in a **side-by-side diff** viewer, edit proposed code or commit message directly, and click **Approve & Attach Preview**.
 - **Scheduled Run:** Applies your pre-approved changes verbatim (deterministic, reviewable, and 100% offline-capable once approved), runs optional `verify_cmd` with rollback, commits only those changed files, and pushes. *(Optional fallback: leave preview empty to let AI generate edits at run time.)*
 
-## Desktop UI Highlights
-
-- **Dark / Light Theme Switcher:** Minimalist GitHub-inspired Dark (default) and Light themes with live toggle in the top bar and Settings, plus Windows High-DPI awareness for sharp text on 125%/150% displays.
-- **KPI Overview Strip & Live Sidebar Badges:** See scheduled tasks, pending queue count, recorded commits, and linked repos at a glance.
-- **Fast Workflow Tools:** Search & mode/repo filters on Schedule and Commit History, clickable column sorting on every table, right-click context menus, **Duplicate Task** (for quick multi-day setups), color-coded filterable Activity Logs, and keyboard shortcuts (`Ctrl+N`, `Ctrl+P`, `F5`).
-- **Interactive Diff Viewer & One-Click Revert:** Changed-files sidebar, `Ctrl+F` search with match cycling, wrap toggle, `Copy Hash`, `Copy Diff`, and safe `git revert --no-edit` (branch-aware, merge-safe, auto-aborts on conflicts).
 
 ## Local Storage & Security Note
 
